@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/ndrake127/nickcraft/main/screenshots/lightingtest.png)
